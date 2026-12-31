@@ -1,9 +1,9 @@
 ---
-name: asset-first
+name: lazy-ai-3d
 description: Search the web for suitable free, reusable assets before creating project assets from scratch. Use verified assets directly and record their provenance in licensi.md. Applies across asset types, including 3D models, textures, icons, illustrations, fonts, and other media.
 ---
 
-# Asset First
+# Lazy AI 3D
 
 When a project needs an asset, look for a free, ready-to-use version before making one from scratch. Follow project constraints and explicit user instructions about original assets, sources, and internet access.
 
