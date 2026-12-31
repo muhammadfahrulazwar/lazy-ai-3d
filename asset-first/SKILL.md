@@ -9,6 +9,8 @@ When a project needs an asset, look for a free, ready-to-use version before maki
 
 ## Find and use assets
 
+For large projects, map the main asset categories from the brief before searching. For example, a playable fantasy map might need terrain, vegetation, buildings, ruins, and props. Search for suitable free assets or packs in every main category before creating anything from scratch. A pack can cover several categories. After the search, create only the assets still missing.
+
 1. Use the project context to identify the asset's purpose, style, format, and important import constraints. Search for assets that meet those needs. If the project needs several similar assets, look for a consistent pack.
 2. Open the official asset or release page. Verify that the download is free, that the license covers the selected files, and that its terms allow the intended use, including modification, distribution, or commercial use where relevant. Prefer licenses with simple terms. When the usage context is unclear, favor assets that permit commercial use, modification, and the distribution the project needs.
 3. Verify the license for the asset itself. A free-download label, the hosting domain, or a repository's code license alone cannot establish the asset's terms. On GitHub, check which folders or files the license covers and look for separate licenses included in the asset pack. If you cannot verify the license or its scope, move to another candidate.
