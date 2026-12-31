@@ -1,13 +1,13 @@
 # Lazy AI 3D
 
-**Asset First** adalah skill Codex yang mencari aset gratis di internet sebelum membuatnya dari nol. Kalau asetnya cocok dan lisensinya mengizinkan penggunaan di proyek, skill memakai aset tersebut dan mencatat sumber, lisensi, serta atribusi yang diperlukan di `licensi.md`.
+**Asset First** is a Codex skill that searches the web for free assets before creating them from scratch. When an asset fits the project and its license allows the intended use, the skill uses it and records the source, license, and required attribution in `licensi.md`.
 
-## Pasang di Codex
+## Install in Codex
 
-1. Clone atau unduh repo ini.
-2. Salin folder [asset-first](asset-first/) ke folder skill Codex. Di Windows, lokasi yang dipakai saat membuat skill ini adalah `%USERPROFILE%/.codex/skills/`. Jika `CODEX_HOME` disetel, gunakan folder `skills` di dalamnya.
-3. Buka chat Codex baru dan panggil `$asset-first`.
+1. Clone or download this repository.
+2. Copy the [asset-first](asset-first/) folder to your Codex skills directory. On Windows, the default is `%USERPROFILE%/.codex/skills/`. If you set `CODEX_HOME`, use its `skills` subdirectory.
+3. Start a new Codex chat and invoke `$asset-first`.
 
-Contoh prompt
+## Example prompt
 
-> Pakai $asset-first untuk cari tiga model bangunan 3D gratis yang boleh dipakai komersial. Unduh ke proyek ini dan catat lisensinya.
+> Use $asset-first to find three free 3D building models licensed for commercial use. Download them into this project and record their licenses.
